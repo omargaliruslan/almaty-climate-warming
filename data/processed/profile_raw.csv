@@ -1,0 +1,15 @@
+,dtype,n_missing,share_missing,n_unique,min,max,example
+apparent_temperature_mean,float64,1,3e-05,563,-29.0,32.5,-9.0
+et0_fao_evapotranspiration,float64,1,3e-05,693,0.21,7.44,1.08
+precipitation_hours,float64,0,0.0,25,0.0,24.0,0.0
+precipitation_sum,float64,1,3e-05,360,0.0,53.2,0.0
+rain_sum,float64,1,3e-05,359,0.0,53.2,0.0
+shortwave_radiation_sum,float64,1,3e-05,2912,1.54,32.13,8.32
+snowfall_sum,float64,1,3e-05,124,0.0,10.01,0.0
+temperature_2m_max,float64,0,0.0,531,-19.5,38.9,3.2
+temperature_2m_mean,float64,1,3e-05,503,-24.1,32.0,-4.1
+temperature_2m_min,float64,0,0.0,481,-28.8,24.6,-7.8
+time,str,0,0.0,31412,,,1983-01-01
+weather_code,int64,0,0.0,13,0.0,75.0,1
+wind_direction_10m_dominant,float64,1,3e-05,361,0.0,360.0,170.0
+wind_speed_10m_max,float64,0,0.0,194,2.6,26.0,14.5

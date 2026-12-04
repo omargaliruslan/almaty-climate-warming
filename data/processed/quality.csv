@@ -1,0 +1,18 @@
+metric,before,after,note
+rows,31412,31412,одна строка = один день в Алматы
+unique_dates,31412,31412,ключ = date
+period_start,1940-01-01,1940-01-01,
+period_end,2025-12-31,2025-12-31,
+share_missing_t_mean,3e-05,0.0,целевая; заполнение только (max+min)/2
+share_missing_any_numeric,3e-05,3e-05,прочие пропуски оставлены NaN
+bad_dates,,0,журнал очистки
+duplicate_dates,,0,журнал очистки
+missing_calendar_days,,0,журнал очистки
+values_out_of_range,,0,журнал очистки
+missing_t_mean_before,,1,журнал очистки
+rows_dropped_no_temp,,0,журнал очистки
+rows_with_other_missing,,1,журнал очистки
+temp_inconsistent,,0,журнал очистки
+t_outliers_iqr_flagged,,332,журнал очистки
+unknown_weather_codes,,0,журнал очистки
+incomplete_years,,0,журнал очистки

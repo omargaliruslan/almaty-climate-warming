@@ -1,0 +1,34 @@
+metric,value,note
+period,1940–2025,полные годы
+n_days,31412,одна строка = один день
+trend_per_decade,0.15,°C за 10 лет (OLS)
+trend_ci,0.05…0.24,95% block bootstrap
+warming_total,1.25,°C за 85 лет по тренду
+mean_1961_1990,9.6,"°C, базовый период ВМО"
+mean_1996_2025,10.35,"°C, последние 30 лет"
+diff_periods,0.76,°C
+hot_days_base,17.6,"дней/год, t_max ≥ 30"
+hot_days_recent,22.2,дней/год
+very_hot_days_base,0.4,"дней/год, t_max ≥ 35"
+very_hot_days_recent,0.7,дней/год
+frost_days_base,119.4,"дней/год, t_min < 0"
+frost_days_recent,113.8,дней/год
+heating_days_base,159.2,"дней/год, t_mean ≤ 8"
+heating_days_recent,150.3,дней/год
+hdd_change_pct,-6.1,% градусо-суток отопления
+fastest_season,весна,+0.26 °C/10 лет
+slope_pre1980,-0.05,°C/10 лет (модель с изломом)
+slope_post1980,0.31,°C/10 лет (модель с изломом)
+accel_p_hac,0.0181974731591978,H0: наклон не изменился в 1980
+diff_periods_ci,0.46…1.11,"°C, block bootstrap"
+p_periods_eff,0.0001185721808496,Welch с эффективным n
+mk_p_modified,1.7904129068213592e-08,Mann–Kendall Hamed–Rao
+snow_winter_base,40.8,"см за зиму, 1961–1990"
+snow_winter_recent,35.8,"см за зиму, 1996–2025"
+year_coef_ci,-0.03…0.13,"°C/10 лет, HAC"
+year_coef_monthly_model,0.05,°C/10 лет при прочих равных
+reg_baseline_rmse,2.01,"°C, норма месяца 1940–2009"
+reg_best_rmse,1.72,ridge(alpha=0.01)
+cls_baseline_f1,0.0,самый частый класс
+cls_best_f1,0.661,hist_gradient_boosting
+cls_best_auc,0.716,hist_gradient_boosting

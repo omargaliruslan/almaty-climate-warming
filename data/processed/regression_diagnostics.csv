@@ -1,0 +1,22 @@
+metric,value
+A1_r2,0.21907041578010422
+A2_r2,0.30290743764467665
+A1_adj_r2,0.20977363501558155
+A2_adj_r2,0.2861100265035845
+A_F_hinge,9.982136075657376
+A_F_hinge_p,0.0022056927387542613
+A_durbin_watson,1.7375646995897063
+A_resid_lag1,0.1075383701388093
+A_shapiro_p,0.04256808076598754
+B_year_per_decade,0.04775031070086546
+B_year_ci_low,-0.030655378936633917
+B_year_ci_high,0.12615600033835567
+B_ridge_alpha,0.01
+B_max_vif,5.530543749617057
+B_hgb_params,"{'model__learning_rate': 0.05, 'model__max_depth': None}"
+C_logit_C,10
+C_hgb_params,"{'model__learning_rate': 0.05, 'model__max_depth': 3}"
+C_warm_threshold_share_train,0.340738423028786
+C_warm_share_test,0.43822724161533194
+C_best_model,hist_gradient_boosting
+train_end,2009

@@ -1,0 +1,24 @@
+{
+  "how": "manual browser download, imported from e8ad40cb-archive.json",
+  "grid_latitude": 43.25,
+  "grid_longitude": 77.0,
+  "grid_elevation_m": 817.0,
+  "source": "Open-Meteo Historical Weather API (ERA5 reanalysis)",
+  "docs": "https://open-meteo.com/en/docs/historical-weather-api",
+  "license": "CC BY 4.0 — Open-Meteo.com; Copernicus Climate Change Service (ERA5)",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=43.2389&longitude=76.8897&start_date=1940-01-01&end_date=2025-12-31&daily=weather_code%2Ctemperature_2m_max%2Ctemperature_2m_min%2Ctemperature_2m_mean%2Capparent_temperature_mean%2Cprecipitation_sum%2Crain_sum%2Csnowfall_sum%2Cprecipitation_hours%2Cwind_speed_10m_max%2Cwind_direction_10m_dominant%2Cshortwave_radiation_sum%2Cet0_fao_evapotranspiration&timezone=Asia%2FAlmaty&models=era5",
+  "params": {
+    "latitude": 43.2389,
+    "longitude": 76.8897,
+    "start_date": "1940-01-01",
+    "end_date": "2025-12-31",
+    "daily": "weather_code,temperature_2m_max,temperature_2m_min,temperature_2m_mean,apparent_temperature_mean,precipitation_sum,rain_sum,snowfall_sum,precipitation_hours,wind_speed_10m_max,wind_direction_10m_dominant,shortwave_radiation_sum,et0_fao_evapotranspiration",
+    "timezone": "Asia/Almaty",
+    "models": "era5"
+  },
+  "downloaded_at_utc": "2026-12-04T14:29:49+00:00",
+  "file": "openmeteo_almaty_daily.json",
+  "bytes": 2293790,
+  "sha256": "dd1e6a4a72695fa588a8e733a2383663e35f40ac1164a76b622b596a3e9a7f9a",
+  "n_days": 31412
+}

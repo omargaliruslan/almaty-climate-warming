@@ -1,0 +1,6 @@
+metric,value
+annual_resid_lag1,0.10456625426864015
+annual_n,86.0
+annual_n_eff,69.71723229394267
+daily_anom_lag1,0.8224119163465918
+durbin_watson_annual,1.7375646995897065
