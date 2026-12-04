@@ -1,6 +1,6 @@
 # Карта отчёта: глава → откуда числа
 
-Сам отчёт генерируется: `python src/build_report.py` → `reports/Final_Report.docx/.pdf`. Перечитайте его и дополните своими словами.
+Сам отчёт генерируется: `python src/build_report.py` → `reports/Final_Report.docx/.pdf`.
 
 Числа переносить только из вывода ноутбуков / `data/processed/*.csv` / `reports/summary.md`.
 Подпись рисунка: «Рисунок N. Название; notebook 03_transform_eda.ipynb, рис. X».

@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import paths as P  # noqa: E402
 from src.stats_utils import fmt_p  # noqa: E402
 
-from src.project_info import AUTHOR, GROUP, REPO_URL  # noqa: E402  (заполните в src/project_info.py)
+from src.project_info import AUTHOR, GROUP, REPO_URL  # noqa: E402
 
 NAVY = RGBColor(0x1B, 0x26, 0x31)
 RED = RGBColor(0xC0, 0x39, 0x2B)
